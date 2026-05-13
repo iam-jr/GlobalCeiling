@@ -1,0 +1,490 @@
+:root {
+	--bg: #f4f8ff;
+	--card: rgba(255, 255, 255, 0.8);
+	--ink: #0f2147;
+	--ink-soft: #3c4d73;
+	--line: rgba(9, 37, 84, 0.14);
+	--primary: #00aef3;
+	--accent: #ff7b29;
+	--ath: #00b56e;
+	--white: #ffffff;
+	--shadow: 0 14px 40px rgba(0, 52, 125, 0.18);
+	--radius-lg: 24px;
+	--radius-md: 16px;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	font-family: "Outfit", "Trebuchet MS", sans-serif;
+	color: var(--ink);
+	background:
+		radial-gradient(circle at 0% 0%, rgba(0, 174, 243, 0.19), transparent 34%),
+		radial-gradient(circle at 100% 8%, rgba(255, 123, 41, 0.2), transparent 38%),
+		var(--bg);
+	min-height: 100vh;
+	overflow-x: hidden;
+}
+
+.bg-orb {
+	position: fixed;
+	width: 340px;
+	height: 340px;
+	border-radius: 50%;
+	filter: blur(65px);
+	z-index: -1;
+	pointer-events: none;
+}
+
+.bg-orb-left {
+	top: -130px;
+	left: -80px;
+	background: rgba(0, 174, 243, 0.35);
+}
+
+.bg-orb-right {
+	right: -80px;
+	bottom: -120px;
+	background: rgba(255, 123, 41, 0.28);
+}
+
+.topbar {
+	position: sticky;
+	top: 0;
+	z-index: 30;
+	max-width: 1120px;
+	margin: 18px auto;
+	padding: 12px 18px;
+	border: 1px solid var(--line);
+	border-radius: 20px;
+	background: rgba(255, 255, 255, 0.76);
+	backdrop-filter: blur(12px);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 14px;
+}
+
+.brand {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	text-decoration: none;
+	color: var(--ink);
+}
+
+.brand-logo {
+	width: 54px;
+	height: 54px;
+	border-radius: 14px;
+	box-shadow: 0 6px 16px rgba(9, 37, 84, 0.2);
+}
+
+.brand-kicker {
+	margin: 0;
+	font-size: 0.72rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--ink-soft);
+}
+
+.brand-name {
+	margin: 3px 0 0;
+	font-family: "Sora", "Trebuchet MS", sans-serif;
+	font-size: 1.1rem;
+	font-weight: 700;
+}
+
+.menu-btn {
+	display: none;
+}
+
+.translate-btn {
+	border: 1px solid var(--line);
+	background: rgba(255, 255, 255, 0.82);
+	border-radius: 999px;
+	padding: 9px 12px;
+	font-weight: 700;
+	font-family: "Sora", "Trebuchet MS", sans-serif;
+	font-size: 0.84rem;
+	color: var(--ink);
+	cursor: pointer;
+	transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.translate-btn:hover {
+	transform: translateY(-1px);
+	background: rgba(0, 174, 243, 0.12);
+}
+
+.nav-links {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.nav-links a {
+	text-decoration: none;
+	color: var(--ink);
+	font-weight: 500;
+	padding: 8px 12px;
+	border-radius: 999px;
+	transition: background 0.25s ease;
+}
+
+.nav-links a:hover {
+	background: rgba(0, 174, 243, 0.14);
+}
+
+main {
+	max-width: 1120px;
+	margin: 0 auto;
+	padding: 10px 20px 70px;
+}
+
+section {
+	margin-top: 34px;
+}
+
+.hero {
+	display: grid;
+	grid-template-columns: 1.2fr 0.85fr;
+	gap: 24px;
+	align-items: stretch;
+}
+
+.hero-content,
+.hero-card,
+.service-card,
+.product-card,
+.about,
+.contact {
+	border: 1px solid var(--line);
+	border-radius: var(--radius-lg);
+	background: var(--card);
+	backdrop-filter: blur(10px);
+	box-shadow: var(--shadow);
+}
+
+.hero-content,
+.hero-card,
+.about,
+.contact {
+	padding: 28px;
+}
+
+.eyebrow {
+	margin: 0;
+	font-size: 0.76rem;
+	font-weight: 600;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+	color: var(--ink-soft);
+}
+
+h1,
+h2,
+h3 {
+	margin-top: 8px;
+	margin-bottom: 10px;
+	font-family: "Sora", "Trebuchet MS", sans-serif;
+	line-height: 1.18;
+}
+
+h1 {
+	font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h2 {
+	font-size: clamp(1.5rem, 2.4vw, 2.2rem);
+}
+
+h3 {
+	font-size: clamp(1.15rem, 2vw, 1.4rem);
+}
+
+.hero-copy,
+.about-copy,
+.service-card p,
+.product-info p,
+.modal-content p {
+	color: var(--ink-soft);
+	line-height: 1.62;
+}
+
+.hero-cta,
+.contact-actions,
+.modal-actions {
+	margin-top: 18px;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+}
+
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	text-decoration: none;
+	border: 0;
+	cursor: pointer;
+	border-radius: 999px;
+	padding: 11px 18px;
+	font-weight: 600;
+	font-size: 0.97rem;
+	transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn:hover {
+	transform: translateY(-2px);
+}
+
+.btn-primary {
+	background: linear-gradient(120deg, var(--primary), #10cdfc);
+	color: var(--white);
+	box-shadow: 0 8px 20px rgba(0, 174, 243, 0.35);
+}
+
+.btn-secondary {
+	background: rgba(15, 33, 71, 0.07);
+	color: var(--ink);
+}
+
+.btn-ath {
+	background: linear-gradient(120deg, #00b56e, #24cc8a);
+	color: var(--white);
+}
+
+.hero-metrics {
+	margin: 18px 0 0;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.hero-metrics li {
+	padding: 10px 14px;
+	border: 1px solid var(--line);
+	border-radius: 999px;
+	font-size: 0.9rem;
+}
+
+.hero-metrics strong {
+	font-family: "Sora", "Trebuchet MS", sans-serif;
+}
+
+.hero-card p {
+	margin-top: 4px;
+	color: var(--ink-soft);
+}
+
+.hero-card ul {
+	margin: 20px 0 0;
+	padding-left: 18px;
+	color: var(--ink-soft);
+	line-height: 1.8;
+}
+
+.section-head {
+	margin-bottom: 14px;
+}
+
+.service-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+
+.service-card {
+	padding: 22px;
+}
+
+.product-card {
+	padding: 16px;
+	display: grid;
+	grid-template-columns: 0.95fr 1.05fr;
+	gap: 18px;
+	align-items: center;
+}
+
+.product-image,
+.modal-image {
+	width: 100%;
+	height: auto;
+	border-radius: 20px;
+	border: 1px solid var(--line);
+}
+
+.pill {
+	display: inline-flex;
+	margin: 0;
+	padding: 6px 12px;
+	border-radius: 999px;
+	background: rgba(255, 123, 41, 0.13);
+	color: #8f4518;
+	font-size: 0.8rem;
+	font-weight: 600;
+}
+
+.site-footer {
+	padding: 26px 20px 50px;
+	text-align: center;
+	color: var(--ink-soft);
+	font-size: 0.92rem;
+}
+
+.modal {
+	position: fixed;
+	inset: 0;
+	z-index: 60;
+	display: grid;
+	place-items: center;
+	padding: 18px;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.25s ease;
+}
+
+.modal.open {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+.modal-backdrop {
+	position: absolute;
+	inset: 0;
+	background: rgba(8, 24, 56, 0.57);
+	backdrop-filter: blur(3px);
+}
+
+.modal-card {
+	position: relative;
+	width: min(860px, 100%);
+	max-height: 90vh;
+	overflow: auto;
+	border-radius: 24px;
+	background: #ffffff;
+	padding: 18px;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+	box-shadow: 0 30px 60px rgba(0, 21, 51, 0.35);
+}
+
+.modal-content {
+	padding: 6px 6px 6px 0;
+}
+
+.modal-close {
+	position: absolute;
+	top: 14px;
+	right: 14px;
+	width: 36px;
+	height: 36px;
+	border: 0;
+	border-radius: 50%;
+	font-size: 1.15rem;
+	background: rgba(11, 33, 74, 0.1);
+	color: var(--ink);
+	cursor: pointer;
+}
+
+.price {
+	margin: 12px 0 6px;
+	font-size: 1.6rem;
+	color: #0d6ea5;
+	font-family: "Sora", "Trebuchet MS", sans-serif;
+	font-weight: 700;
+}
+
+.reveal {
+	opacity: 0;
+	transform: translateY(20px) scale(0.99);
+	transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.reveal.revealed {
+	opacity: 1;
+	transform: translateY(0) scale(1);
+}
+
+@media (max-width: 930px) {
+	.topbar {
+		margin: 12px;
+	}
+
+	.menu-btn {
+		display: inline-flex;
+		border: 1px solid var(--line);
+		background: rgba(255, 255, 255, 0.7);
+		border-radius: 999px;
+		padding: 9px 13px;
+		color: var(--ink);
+		font-weight: 600;
+	}
+
+	.translate-btn {
+		padding: 9px 11px;
+	}
+
+	.nav-links {
+		position: absolute;
+		top: calc(100% + 8px);
+		right: 0;
+		border: 1px solid var(--line);
+		background: rgba(255, 255, 255, 0.95);
+		border-radius: 16px;
+		box-shadow: var(--shadow);
+		min-width: 200px;
+		padding: 9px;
+		display: none;
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.nav-links.open {
+		display: flex;
+	}
+
+	.hero,
+	.product-card,
+	.modal-card {
+		grid-template-columns: 1fr;
+	}
+
+	.service-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 640px) {
+	.hero-content,
+	.hero-card,
+	.about,
+	.contact {
+		padding: 20px;
+	}
+
+	.brand-kicker {
+		display: none;
+	}
+
+	.brand-name {
+		font-size: 0.98rem;
+	}
+
+	.hero-cta .btn,
+	.contact-actions .btn,
+	.modal-actions .btn {
+		width: 100%;
+	}
+}

@@ -1,0 +1,23 @@
+<svg width="320" height="320" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Global Ceiling Logo</title>
+  <desc id="desc">Stylized house roof and ceiling line with radiant gradient</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00C2FF"/>
+      <stop offset="100%" stop-color="#FF7B29"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0A2B5A"/>
+      <stop offset="100%" stop-color="#083A7A"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="18" y="18" width="284" height="284" rx="84" fill="url(#bg)"/>
+  <path d="M78 155L160 89L242 155" stroke="url(#line)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M105 149V226H215V149" stroke="url(#line)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M118 177H202" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <path d="M118 203H182" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="255" cy="88" r="22" fill="#FFFFFF" fill-opacity="0.92"/>
+  <path d="M255 73V103" stroke="#0A2B5A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M240 88H270" stroke="#0A2B5A" stroke-width="7" stroke-linecap="round"/>
+</svg>

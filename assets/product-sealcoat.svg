@@ -1,0 +1,34 @@
+<svg width="900" height="600" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Global Shield Exterior Seal</title>
+  <desc id="desc">Product illustration for weather-resistant exterior sealant bucket</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E9F7FF"/>
+      <stop offset="100%" stop-color="#FFF1E8"/>
+    </linearGradient>
+    <linearGradient id="bucket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0A2B5A"/>
+    </linearGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00C2FF"/>
+      <stop offset="100%" stop-color="#FF7B29"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="600" fill="url(#background)"/>
+  <ellipse cx="450" cy="518" rx="205" ry="42" fill="#A3B5D7" fill-opacity="0.35"/>
+
+  <rect x="295" y="150" width="310" height="320" rx="30" fill="url(#bucket)"/>
+  <rect x="275" y="125" width="350" height="48" rx="24" fill="#133D88"/>
+  <path d="M320 120C340 70 560 70 580 120" fill="none" stroke="#0A2B5A" stroke-width="15" stroke-linecap="round"/>
+
+  <rect x="335" y="220" width="230" height="170" rx="26" fill="url(#label)"/>
+  <text x="450" y="275" text-anchor="middle" font-size="40" font-family="Sora, Arial, sans-serif" font-weight="700" fill="#FFFFFF">GLOBAL</text>
+  <text x="450" y="320" text-anchor="middle" font-size="34" font-family="Sora, Arial, sans-serif" font-weight="700" fill="#FFFFFF">SHIELD</text>
+  <text x="450" y="357" text-anchor="middle" font-size="20" font-family="Sora, Arial, sans-serif" fill="#F0F9FF">EXTERIOR SEAL</text>
+
+  <circle cx="590" cy="210" r="20" fill="#FFFFFF" fill-opacity="0.94"/>
+  <path d="M590 196V224" stroke="#0A2B5A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M576 210H604" stroke="#0A2B5A" stroke-width="6" stroke-linecap="round"/>
+</svg>
